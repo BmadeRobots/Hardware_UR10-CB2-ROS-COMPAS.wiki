@@ -24,3 +24,6 @@ https://wiki.ros.org/rosbridge_suite
 
 ### Install ROS Grashopper Component
 https://gramaziokohler.github.io/compas_fab/latest/examples/03_backends_ros/06_ros_in_grasshopper.html
+
+### Timber Assembly Workshop Reference
+https://github.com/gramaziokohler/workshop_mcneel_2021
