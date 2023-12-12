@@ -30,3 +30,5 @@ https://gramaziokohler.github.io/compas_fab/latest/examples/03_backends_ros/06_r
 https://github.com/gramaziokohler/workshop_mcneel_2021
 ### COMPAS Extensions
 https://compas.dev/extensions.html
+### Create Custom End-Effector
+https://gramaziokohler.github.io/compas_fab/latest/examples/03_backends_ros/07_ros_create_urdf_ur5_with_measurement_tool.html
