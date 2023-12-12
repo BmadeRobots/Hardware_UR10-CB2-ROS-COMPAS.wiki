@@ -10,7 +10,8 @@ https://compas.dev/index.html
 https://gramaziokohler.github.io/compas_fab/latest/
 
 ### List of complete ROS systems
-https://gramaziokohler.github.io/compas_fab/0.11.0/backends/ros.html#ros-bundles-list
+https://gramaziokohler.github.io/compas_fab/0.11.0/backends/ros.html#ros-bundles-list <br>
+https://gramaziokohler.github.io/compas_fab/latest/backends/ros.html
 
 ### Install COMPAS
 https://github.com/compas-dev/compas <br>
