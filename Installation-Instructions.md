@@ -19,6 +19,9 @@ https://github.com/compas-dev/compas <br>
 ### Install COMPAS FAB
 https://github.com/compas-dev/compas_fab <br>
 
+### Install COMPAS FAB for Rhino
+https://gramaziokohler.github.io/compas_fab/latest/getting_started.html <br>
+
 ### Install ROS bridge on Linux PC
 https://wiki.ros.org/rosbridge_suite
 
